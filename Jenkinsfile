@@ -3,7 +3,7 @@ pipeline {
 	stages {
 		stage("Fetch Code") {
 			steps {
-				git branch: 'main' , url: 'https://github.com/abhinavgadekar/project2'
+				git branch: 'main' , url: 'https://github.com/abhinavgadekar/project2.git'
 			}
 		}
 		stage("Build Docker Image") {
